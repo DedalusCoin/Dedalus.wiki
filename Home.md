@@ -1,0 +1,3 @@
+Welcome to the Dedalus wiki,
+
+EU international data transfer regulations allow data to be sent to 'safe' countries that are 'Privacy Shield' participants i.e. the US. This regulation effectively prohibits the transmission of PII across a globally decentralised network (that comprises of non-privacy shield participants).  In light of this, I would like to build a decentralised payments network, with the ability to be centralised within a third country, i.e. a privacy shield participant. This could be achieved by certain geofencing processes. Built in regulation is the key aspect of the idea.
